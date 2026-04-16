@@ -46,5 +46,5 @@ If you have a product idea, an engineering problem, or just want to talk through
 <br>
 
 <div align="center">
-<sub>Devcollar Private Limited &nbsp;|&nbsp; Lucknow, India</sub>
+<sub>Devcollar Private Limited &nbsp;|&nbsp; India</sub>
 </div>
